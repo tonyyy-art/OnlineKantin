@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Struk Pesanan</title>
-  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="../public/css/style.css" />
 </head>
 <body>
   <header>
@@ -36,6 +36,7 @@
         <table class="rincian">
           ${baris}
           <tr class="garis"><td>Subtotal</td><td id="struk-subtotal">${formatRupiah(p.subtotal)}</td></tr>
+          <tr><td>Diskon mahasiswa</td><td id="struk-diskon">${p.diskon > 0 ? "-" + formatRupiah(p.diskon) : formatRupiah(0)}</td></tr>
           <tr><td>Pajak (10%)</td><td id="struk-pajak">${formatRupiah(p.pajak)}</td></tr>
           <tr><td>Biaya layanan</td><td id="struk-biaya-layanan">${formatRupiah(p.biaya_layanan)}</td></tr>
           <tr class="total"><td>Total</td><td id="struk-total">${formatRupiah(p.total)}</td></tr>
